@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alien Games - Inicio</title>
+    <link rel="stylesheet" href="semana2 css/styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <img src="alien.jpg" alt="Logo Alien Games" class="logo">
+        <h1>Alien Games</h1>
+    </header>
+
+    <nav class="nav">
+        <ul class="nav-list">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="pages/juegos.html">Juegos</a></li>
+            <li><a href="pages/galeria.html">Galería</a></li>
+            <li><a href="pages/contactos.html">Contactos</a></li>
+            <li><a href="pages/registrar.html">Registrarse</a></li>
+        </ul>
+    </nav>
+
+    <main class="layout">
+        <section class="hero">
+            <h2>Bienvenido a Alien Games</h2>
+            <p>Acá se va a desarrollar lo aprendido en clases. Este es el sitio de Alien Games.</p>
+            <img src="alien.jpg" alt="Imagen de alien" class="hero-img">
+        </section>
+
+        <section class="login">
+            <h2>Iniciar Sesión</h2>
+            <form action="/formulario" method="post" class="form">
+                <label for="usuario">Usuario</label>
+                <input id="usuario" type="text" placeholder="Escribe tu usuario" name="usuario">
+
+                <label for="password">Password</label>
+                <input id="password" type="password" placeholder="Escribe tu contraseña" name="password">
+
+                <button type="submit">Iniciar Sesión</button>
+
+                <p class="form-link">
+                    ¿No tienes cuenta?
+                    <a href="pages/registrar.html">Registrarme</a>
+                </p>
+            </form>
+        </section>
+
+        <section class="highlights">
+            <article class="card">Acción</article>
+            <article class="card">Aventura</article>
+            <article class="card">Multijugador</article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Alien Games - Todos los derechos reservados</p>
+        <p>
+            Seguinos en:
+            <a href="#">Instagram</a> |
+            <a href="#">Twitter</a> |
+            <a href="#">Facebook</a>
+        </p>
+    </footer>
+
+</body>
+</html>
